@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Agent - LLM Powered Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">₿</div>
+                    <div class="logo-text">
+                        <h1>Crypto Agent</h1>
+                        <p>LLM-Powered Knowledge Assistant</p>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button class="btn-secondary" id="viewKbBtn">
+                        <span class="icon">📊</span> View KB
+                    </button>
+                    <button class="btn-secondary" id="resetBtn">
+                        <span class="icon">🔄</span> Reset
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Chat Container -->
+            <div class="chat-container" id="chatContainer">
+                <!-- Welcome Message -->
+                <div class="welcome-message">
+                    <div class="welcome-icon">🤖</div>
+                    <h2>Welcome to Crypto Agent</h2>
+                    <p>I'm an AI assistant powered by LLM technology with strict KB-First policy.</p>
+                    <div class="feature-grid">
+                        <div class="feature-card">
+                            <span class="feature-icon">🧠</span>
+                            <span>Chain of Thought</span>
+                        </div>
+                        <div class="feature-card">
+                            <span class="feature-icon">📚</span>
+                            <span>Knowledge Base</span>
+                        </div>
+                        <div class="feature-card">
+                            <span class="feature-icon">🔌</span>
+                            <span>API Integration</span>
+                        </div>
+                        <div class="feature-card">
+                            <span class="feature-icon">💬</span>
+                            <span>Context Aware</span>
+                        </div>
+                    </div>
+                    <div class="quick-actions">
+                        <p class="quick-label">Try these queries:</p>
+                        <button class="quick-btn" data-query="What is the price of Bitcoin?">💰 Bitcoin Price</button>
+                        <button class="quick-btn" data-query="Tell me about Ethereum">📖 About Ethereum</button>
+                        <button class="quick-btn" data-query="What is its consensus?">🔗 Follow-up Question</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="input-area">
+                <div class="input-container">
+                    <textarea 
+                        id="userInput" 
+                        placeholder="Ask about cryptocurrencies..." 
+                        rows="1"></textarea>
+                    <button id="sendBtn" class="btn-send">
+                        <span class="icon">📤</span>
+                    </button>
+                </div>
+                <div class="input-footer">
+                    <span class="token-counter" id="tokenCounter">Tokens: 0</span>
+                    <span class="status" id="status">Ready</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- KB Modal -->
+    <div class="modal" id="kbModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Knowledge Base</h2>
+                <button class="modal-close" id="closeKbModal">&times;</button>
+            </div>
+            <div class="modal-body" id="kbContent">
+                Loading...
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
